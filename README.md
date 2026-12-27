@@ -1,0 +1,1 @@
+Filters a CSV stream of journald errors from SVG icon build jobs and prints a deterministically sorted CSV digest.
